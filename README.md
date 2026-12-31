@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D0A,50:14140F,100:0B0D0A&height=230&section=header&text=NILUVERSE&fontColor=E8DCC0&fontSize=52&fontAlignY=36&desc=Nilusha%20Madhuwanthi%20%E2%80%94%20Full-Stack%20Engineer%20in%20training&descSize=16&descAlignY=58&animation=fadeIn" alt="banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1000&color=C9A85C&center=true&vCenter=true&width=780&lines=Software+Engineering+Undergraduate+%40+SLIIT;One+live+internship+%2B+two+completed;30+shipped+repositories+and+counting;22+projects+live+right+now+%E2%80%94+not+just+source+code" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1000&color=C9A85C&center=true&vCenter=true&width=780&lines=Software+Engineering+Undergraduate+%40+SLIIT;One+live+internship+%2B+two+completed;31+shipped+repositories+and+counting;23+projects+live+right+now+%E2%80%94+not+just+source+code" alt="typing" />
 
 <br/>
 
@@ -64,7 +64,7 @@ const nilusha = {
 <td width="40%" valign="top" align="center">
 
 <table width="100%">
-<tr><td align="center"><b>30</b><br/><sub>shipped projects</sub></td><td align="center"><b>3</b><br/><sub>internships</sub></td></tr>
+<tr><td align="center"><b>31</b><br/><sub>shipped projects</sub></td><td align="center"><b>3</b><br/><sub>internships</sub></td></tr>
 <tr><td align="center"><b>11</b><br/><sub>Simplilearn courses</sub></td><td align="center"><b>25+</b><br/><sub>MongoDB badges</sub></td></tr>
 </table>
 
@@ -84,7 +84,7 @@ const nilusha = {
 <td><b>EgoTechWorld</b></td>
 <td>Full Stack Engineer Intern</td>
 <td>Jan/Feb 2027</td>
-<td>🟢 <b>Ongoing — 6 months in</b></td>
+<td>🟢 <b>Ongoing</b></td>
 </tr>
 <tr>
 <td><b>Codveda Technologies</b></td>
@@ -144,7 +144,7 @@ Node.js         ▰▰▰▰▰▰▱▱▱▱ 60%
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:14140F,100:0B0D0A&height=70&section=header&text=Selected%20Work&fontSize=26&fontColor=E8DCC0&animation=fadeIn&fontAlignY=60" width="100%" />
 
 <div align="center">
-<sub><b>30 shipped &middot; 22 live</b> &mdash; every green badge opens the running app</sub>
+<sub><b>31 shipped &middot; 23 live</b> &mdash; every green badge opens the running app</sub>
 </div>
 
 <br/>
@@ -157,6 +157,18 @@ Node.js         ▰▰▰▰▰▰▱▱▱▱ 60%
 <tr>
 <td width="50%" valign="top">
 
+**🎓 Student Management System + LMS** &mdash; Live client system  
+Enrolment &middot; attendance by QR card &middot; fees &amp; payment slips &middot; parent portal &middot; a CMS the owner runs the public site from  
+`PHP 8` `MySQL` `Vanilla JS`
+
+<sub>Built for a tuition institute, running on their own domain &middot; 50 automated test bands &middot; bilingual (English / &#3523;&#3538;&#3458;&#3524;&#3517;)</sub>
+
+[![▲ Live](https://img.shields.io/badge/▲%20Live-harshani.com-16A34A?style=flat-square&logo=php&logoColor=white&labelColor=0B0D0A)](https://harshani.com)
+&ensp;[Code →](https://github.com/nilushamadhuwanthi123/student-management-lms)
+
+</td>
+<td width="50%" valign="top">
+
 **🏥 MediCare** &mdash; Hospital Management  
 Patients &middot; appointments &middot; staff records &middot; role-based access control  
 `React` `Express` `MongoDB`
@@ -165,6 +177,8 @@ Patients &middot; appointments &middot; staff records &middot; role-based access
 &ensp;[Code →](https://github.com/nilushamadhuwanthi123/MediCare-Hospital_Management_System)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **🧭 Orvexa** &mdash; Productivity Platform  
@@ -175,8 +189,6 @@ Drag-drop task boards &middot; real-time collab via Socket.IO &middot; live anal
 &ensp;[Code →](https://github.com/nilushamadhuwanthi123/orvexa-productivity-platform)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **🗂️ WorkPulse** &mdash; Leave &amp; Attendance  
@@ -187,6 +199,8 @@ JWT auth &middot; manager approval workflow &middot; role-based access
 &ensp;[Code →](https://github.com/nilushamadhuwanthi123/WorkPuise_Codveda_Level-03)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **🚨 Rescue3D** &mdash; Disaster Response Simulator  
@@ -198,8 +212,6 @@ Incident lifecycle &middot; haversine routing &middot; real-time sync
 &ensp;[![CI](https://github.com/nilushamadhuwanthi123/rescue3d-disaster-response-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/nilushamadhuwanthi123/rescue3d-disaster-response-simulator/actions/workflows/ci.yml)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **🏫 Uninex Campus Hub** &mdash; Resource Booking  
@@ -210,6 +222,8 @@ Time-slot booking &middot; approval workflow &middot; QR tickets &middot; Google
 &ensp;[Code →](https://github.com/nilushamadhuwanthi123/uninex-campus-hub)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **🏦 NexaBank** &mdash; Online Banking  
@@ -221,8 +235,6 @@ Real balances &middot; ACID transfers &middot; row-locked transactions &middot; 
 [Code →](https://github.com/nilushamadhuwanthi123/NexaBank---Online-Banking-System)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **🌐 LinguaFlow AI** &mdash; Translator  
@@ -232,11 +244,8 @@ Text &amp; voice translation &middot; AI rewriting &middot; usage dashboard
 [Code →](https://github.com/nilushamadhuwanthi123/LinguaFlow-AI-Translator_App)
 
 </td>
-<td width="50%"></td>
 </tr>
 </table>
-
-<!-- ── Security & DevOps ────────────────────────────────────────── -->
 
 <h4 align="center">🛡️ Security &amp; DevOps</h4>
 
@@ -493,7 +502,7 @@ Route scheduling &middot; seat conflict resolution &middot; responsive UI
 
 <div align="center">
 <a href="https://github.com/nilushamadhuwanthi123?tab=repositories">
-<img src="https://img.shields.io/badge/Browse%20all%2030%20repositories-C9A85C?style=for-the-badge&logo=github&logoColor=0B0D0A&labelColor=0B0D0A" />
+<img src="https://img.shields.io/badge/Browse%20all%20repositories-C9A85C?style=for-the-badge&logo=github&logoColor=0B0D0A&labelColor=0B0D0A" />
 </a>
 </div>
 
@@ -501,7 +510,7 @@ Route scheduling &middot; seat conflict resolution &middot; responsive UI
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/30%20Projects%20Shipped-22%20Live%20Right%20Now-C9A85C?style=for-the-badge&labelColor=0B0D0A" />
+<img src="https://img.shields.io/badge/31%20Projects%20Shipped-23%20Live%20Right%20Now-C9A85C?style=for-the-badge&labelColor=0B0D0A" />
 <img src="https://img.shields.io/badge/3%20Internships-EgoTechWorld%20%C2%B7%20Codveda%20%C2%B7%20CodeAlpha-C9A85C?style=for-the-badge&labelColor=0B0D0A" /><br/>
 <img src="https://img.shields.io/badge/11%20Simplilearn%20Courses-Completed-C9A85C?style=for-the-badge&labelColor=0B0D0A" />
 <img src="https://img.shields.io/badge/25%2B%20MongoDB%20Skill%20Badges-Earned-C9A85C?style=for-the-badge&labelColor=0B0D0A" /><br/>
